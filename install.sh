@@ -12,22 +12,27 @@ def tp(text):
     print()
 os.system('clear')
 print("\033[1;36m┌────────────────────────────────────────────────────────┐\033[0m")
-os.system('figlet -f slant "Lawra OS" | lolcat')
+# Screenshot_20260629-162124.png এর মতো ফন্ট স্টাইল করার জন্য 'block' ফন্ট ব্যবহার করা হয়েছে
+os.system('figlet -f block "Lawra OS" | lolcat')
 print("\033[1;36m└────────────────────────────────────────────────────────┘\033[0m")
 print()
 tp("\033[1;32m[+] Activating Premium Environment...\033[0m")
 time.sleep(1)
 tp("\033[1;35m🚀 Hi Users! Enjoy your Lawra OS experience.\033[0m")
-tp("\033[1;33m📢 Join our official channel for updates: https://t.me/codingarmy12\033[0m")
+tp("\033[1;33m📢 Join our official channel for updates: https://t.me/your_telegram_channel\033[0m")
 print()
 print("\033[1;32m👉 Please enter your Name to register your Lawra OS:\033[0m")
 user_name = input("✍️ Name: ")
 
+# প্রতিবার ওপেন হলে যেন আপডেট নেয় এবং ব্যানার পার্মানেন্ট থাকে তার কনফিগারেশন
 bashrc_content = f"""
+clear
+echo -e "\\e[1;34m[*] Checking for environment updates...\\e[0m"
+pkg update && pkg upgrade -y
 clear
 echo -e "\\e[1;32m   [⚡] Disk usage: 88% | U44G of T50G\\e[0m"
 echo -e "\\e[1;36m┌────────────────────────────────────────────────────────┐\\e[0m"
-figlet -f slant "  {user_name}" | lolcat
+figlet -f block "  {user_name}" | lolcat
 echo -e "\\e[1;36m│                                         [📟] Lawra OS  │\\e[0m"
 echo -e "\\e[1;36m└────────────────────────────────────────────────────────┘\\e[0m"
 echo -e "\\e[1;32m[🗓️] \$(date +'%H:%M:%S – %p') | \$(date +'%Y-%b-%a – %d')\\e[0m"
